@@ -16,3 +16,5 @@ By default, only root can access the device. To change this, you can add a rule 
     SUBSYSTEM=="usb", ATTRS{idVendor}=="17a4", TAG+="uaccess"
 
 The VID is Concept2's Vendor ID. The `uaccess` tag grants access to the currently logged-in user. Another possibility, if you need a system account to run a program, is to replace the `TAG` command with `GROUP="plugdev"`. Add the desired account to the `plugdev` group for that account to gain access to the device.
+
+No reloading is needed; just unplug the cable and plug it back in.
