@@ -24,6 +24,10 @@ An Extended Frame contains the following bytes:
 * A Checksum, accumulating the Destination, Source, Command, and Data Frame.
 * A Stop Flag, `0xf2`.
 
+# Response Frames
+
+(TODO)
+
 # Examples
 
 (TODO)
